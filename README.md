@@ -11,7 +11,31 @@ Foundation for the public website redesign and future custom WordPress developme
 GitHub and WordPress are separate systems. This repository does not deploy itself
 and does not contain the WordPress database or a working local WordPress install.
 
-## Current staging state — November 19, 2026
+## Current staging state — December 28, 2026
+
+The approved homepage **4640** is published as the static front page at
+**https://oxygen.pmtparty.com/**. With separate owner approval, inquiry page
+**4662** and Formidable form **13** are publicly accessible for synthetic staging
+tests at **https://oxygen.pmtparty.com/event-form/**. The visible test notice,
+confirmation-only action, protected uploads, and independent mail containment
+remain in place. This is not a live business inquiry workflow.
+
+WordPress search visibility is disabled; both pages return `noindex, nofollow`
+and robots.txt disallows crawling. Production has not been modified.
+
+The publication pass repaired stale combined CSS, replaced draft-preview links,
+added native main landmarks and business email access, refined SEO metadata,
+and reduced the navigation logo's downloaded image size. Brave checks covered
+desktop, tablet and mobile, native form submission and Edit navigation, upload
+privacy, and automated accessibility. Synthetic entries **77** and **78** verified
+the products-only and mixed installation paths.
+
+See [publication evidence and migration checklist](docs/staging-publication-2026-12-28.md)
+and [current handoff](docs/development-handoff.md). The homepage is ready for owner
+review; production launch still requires the documented operational and migration
+checks, particularly real inquiry notifications and a human CAPTCHA review.
+
+## Inquiry development checkpoint — November 19, 2026 (historical)
 
 Authenticated Oxygen development now uses `https://oxygen.pmtparty.com`.
 Homepage draft **4640** has native components and descriptive Structure labels.

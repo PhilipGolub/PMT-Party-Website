@@ -85,8 +85,12 @@ its implementation until the public website foundation is approved.
 - Preserve source form 3, its actions, and historical entries. Work on form 13
   (`pmt-event-inquiry-staging`) in existing Oxygen inquiry draft 4662; do not
   create another inquiry page or duplicate the completed homepage work.
-- Form 13 is administrator-only and has a confirmation action without email,
-  spreadsheet, webhook, or payment actions. Recheck actions before every test.
+- The owner authorized public staging publication of homepage 4640 and inquiry
+  page 4662 in December 2026, including public synthetic tests of form 13.
+  Preserve `blog_public=0`, page noindex, the visible staging notice, upload
+  access restricted to administrators, and independent outbound mail containment.
+  Form 13 has a confirmation action without email, spreadsheet, webhook, or
+  payment actions. Recheck actions before every test.
   Use synthetic information only. Read test entries by known ID or exact
   synthetic search within form 13; never list unrelated customer submissions.
 - Keep field processing, validation, conditional logic, uploads, progress, and
@@ -94,7 +98,8 @@ its implementation until the public website foundation is approved.
   for embedding, and Formidable's scoped style for form appearance.
 - Send explicit form status on updates and verify access restrictions afterward.
   Formidable's renderable internal `published` status does not authorize
-  publication of WordPress pages 4640 or 4662.
+  publication of other WordPress pages or production deployment. Pages 4640 and
+  4662 are now published on staging under the owner's separate authorization.
 - Verify browser submission and entry storage as well as API validation. Test
   protected file access without authentication using synthetic uploads only.
   Do not treat accepted settings as proof of working privacy or notifications.
